@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html>
+<head></head>
+<title>YOUTUBE.COM CLONE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+    p{
+        font-family: Roboto,Arial;
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+    body{
+        margin: 0;
+        padding-top: 60px;
+        padding-left:96px;
+         padding-right:24px;
+         background-color: rgb(248, 248, 248);
+    }
+    .header{
+        height:55px;
+        display:flex;
+        flex-direction: row;
+        justify-content: space-between;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        background-color: white;
+        border-bottom-width: 1px;
+        border-bottom-style:solid;
+        border-bottom-color: rgb(240, 240, 240);
+    }
+    .left-section{
+     
+          width:150px;
+          display: flex;
+        align-items: center;
+  
+ 
+    }
+   .hamburger-menu{
+           height :24px;
+           margin-left: 24px;
+           margin-right: 24px;
+   }
+   .youtube-logo{
+      height :20px;
+   }
+    .middle-section{
+        background-color: lightpink;
+        flex:1;
+        margin-left: 70px;
+        margin-right: 35px;
+        max-width:500px;
+        display:flex;
+        align-items: center;
+    }
+    .search-button{
+        height:40px;
+        width:66px;
+        background-color: rgb(240, 240, 240);
+        border-width: 1px;
+        border-style: solid;
+        border-color: rgb(192,192, 192);
+        margin-left: -1px;
+        margin-right: 10px;
+    }
+    .voice-search-button{
+        height:40px;
+        width:40px;
+        border-radius: 20px;
+        border:none;
+        background-color: rgb(245, 245, 245);
+
+    }
+    .voice-search-icon{
+        height:24px;
+        margin-top: 4px;
+      
+    }
+    .search-bar{
+        flex:1;
+        height:36px;
+        padding-left: 10px;
+        font-size: 16px;
+        border-width:1px;
+        border-style: solid;
+        border-color: rgb(192,192, 192);
+        border-radius: 2px;
+        box-shadow : inset 1px 2px 3px 
+        rgba(0, 0, 0, 0.05);
+    }
+    .search-bar::placeholder{
+        font-family: Roboto,Arial;
+
+    }
+    
+    .search-icon{
+        height: 25px;
+     margin-top: 4px;
+    }
+    .right-position{
+        background-color: lightblue;
+       width:180px;
+       display:flex;
+       align-items: center;
+       justify-content: space-between;
+    }
+    .upload-icon{
+        height:24px;
+    }
+    .youtube-apps-icon{
+        height:24px;
+    }
+    .notifications-icon{
+        height:24px;
+    }
+    .mychannel{
+        height:32x;
+        border-radius: 16px;
+        margin-right: 24px;
+    }
+.thumbnail{
+    width:100%;
+
+}
+.search-bar{
+display: block;
+}
+
+.video-title{
+    margin-top: 0;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    margin-bottom: 10px;
+
+}
+
+
+.video-info-grid{
+    display: grid;
+    grid-template-columns: 50px, 1fr;
+}
+
+.profile-pic{
+     width:36px;
+       border-radius:50px ;
+}
+.thumbnail-row{
+    margin-bottom:8px;
+    position:relative;
+}
+.video-author,
+.video-stats{
+    font-size: 12px;
+    color:rgb(96, 96, 96)
+
+}
+.video-author{
+    margin-bottom:4px ;
+}
+
+.video-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    column-gap: 16px;
+    row-gap: 40px;
+}
+.sidebar{
+    position:fixed;
+    left:0;
+   bottom :0;
+   top:55px;
+   background-color: white;
+   width:72px;
+   z-index: 200;
+   padding-top: 5px;
+
+}
+.sidebar-link{
+    
+    height:80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    cursor: pointer;
+
+    
+}
+.sidebar-link:hover{
+    background-color: rgb(235, 235, 235);
+}
+.sidebar-link img{
+     height:24px;
+     margin-bottom: 4px;
+}
+.sidebar-link div{
+    font-family: Roboto, Arial;
+    font-size: 10px;
+}
+
+</style>
+
+<body>
+    <div class="header">
+        <div class="left-position">
+            <img class="hamburger-menu" src="./hamburger-menu.svg">
+            <img class="youtube-logo" src="./youtube-logo.svg">
+        </div>
+        <div class="middle-position">
+             <input class="search-bar" type="text" placeholder="Search">
+             <button class="search-button">
+                <img class= "search-icon" src="./search.svg">
+             </button>
+             <button class="voice-search-button">
+                <img class="voice-search-icon" src="./voice-search-icon.svg">
+             </button>
+        </div>
+        <div class="-right-position">
+            <img class="upload-icon" src="./upload.svg">
+              <img class="youtube-apps-icon" src="youtube-apps.svg">
+                <img class="notifications-icon" src="./notifications.svg">
+                  <img class="my-channel-icon" src="./my-channel.jpeg">
+        </div>
+       
+    </div>
+    <div class="sidebar">
+     <div class="sidebar-link">
+        <img src="./home.svg">
+        <div>Home</div>
+     </div>
+       <div class="sidebar-link">
+         <img src="./explore.svg">
+          <div>Explore</div>
+       </div>
+
+         <div class="sidebar-link">
+         <img src="./subscriptions.svg">
+          <div>subscriptions</div>
+         </div>
+         <div class="sidebar-link">
+         <img src="./originals.svg">
+          <div>originals</div>
+         </div>
+           <div class="sidebar-link">
+             <img src="./youtube-music.svg">
+              <div>Youtube music</div>
+           </div>
+             <div class="sidebar-link">
+            <img src="./library.svg">
+             <div>Library</div>
+             </div>
+    </div>
+
+<div class="video-grid">
+<div class="video-preview">
+    <div class="thumbnail-row">
+        <img class="thumbnail" src="thumbnail-1.webp">
+    </div>
+
+<div class="video-info-grid">
+    <div class="channel-pic" >
+        <img class="profile-pic" src="./channel-1.jpeg">
+    </div>
+    <div class="video-info">
+   
+    <p class="video-title">
+Talking Tech and AI with Google CEO Sundar Pichai!
+</p>
+<p class="video-author">
+    Marques Brownlee
+</p>
+<p class="video-stats">
+   3.4M views &#183; 6 months ago
+</p>
+</div>
+  </div>
+</div>
+
+  <div class="video-preview">
+    <div class="thumbnail-row">
+        <img class="thumbnail" src="thumbnail-2.webp">
+    </div>
+
+<div class="video-info-grid">
+    <div class="channel-pic" >
+        <img class="profile-pic" src="./channel-2.jpeg">
+    </div>
+    <div class="video-info">
+   
+    <p class="video-title">
+Try Not To Laugh Challenge #9
+</p>
+<p class="video-author">
+  Markiplier
+</p>
+<p class="video-stats">
+     19M views &#183; 4 years ago
+</p>
+</div>
+  </div>
+</div>
+<div class="video-preview">
+    <div class="thumbnail-row">
+        <img class="thumbnail" src="thumbnail-4.webp">
+    </div>
+
+<div class="video-info-grid">
+    <div class="channel-pic" >
+        <img class="profile-pic" src="./channel-4.jpeg">
+    </div>
+    <div class="video-info">
+   
+    <p class="video-title">
+Talking Tech and AI with Google CEO Sundar Pichai!
+</p>
+<p class="video-author">
+    Marques Brownlee
+</p>
+<p class="video-stats">
+   3.4M views &#183; 6 months ago
+</p>
+</div>
+  </div>
+</div>
+
+  <div class="video-preview">
+    <div class="thumbnail-row">
+        <img class="thumbnail" src="thumbnail-5.webp">
+    </div>
+
+<div class="video-info-grid">
+    <div class="channel-pic" >
+        <img class="profile-pic" src="./channel-5.jpeg">
+    </div>
+    <div class="video-info">
+   
+    <p class="video-title">
+Try Not To Laugh Challenge #9
+</p>
+<p class="video-author">
+  Markiplier
+</p>
+<p class="video-stats">
+     19M views &#183; 4 years ago
+</p>
+</div>
+  </div>
+</div>
+<div class="video-preview">
+    <div class="thumbnail-row">
+        <img class="thumbnail" src="thumbnail-6.webp">
+    </div>
+
+<div class="video-info-grid">
+    <div class="channel-pic" >
+        <img class="profile-pic" src="./channel-6.jpeg">
+    </div>
+    <div class="video-info">
+   
+    <p class="video-title">
+Talking Tech and AI with Google CEO Sundar Pichai!
+</p>
+<p class="video-author">
+    Marques Brownlee
+</p>
+<p class="video-stats">
+   3.4M views &#183; 6 months ago
+</p>
+</div>
+  </div>
+</div>
+
+  <div class="video-preview">
+    <div class="thumbnail-row">
+        <img class="thumbnail" src="thumbnail-7.webp">
+    </div>
+
+<div class="video-info-grid">
+    <div class="channel-pic" >
+        <img class="profile-pic" src="./channel-7.jpeg">
+    </div>
+    <div class="video-info">
+   
+    <p class="video-title">
+Try Not To Laugh Challenge #9
+</p>
+<p class="video-author">
+  Markiplier
+</p>
+<p class="video-stats">
+     19M views &#183; 4 years ago
+</p>
+</div>
+  </div>
+</div>
+</div>
+</body>
+</html>
